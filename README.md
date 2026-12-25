@@ -75,15 +75,6 @@ Open to software engineering and applied AI opportunities in Germany.
 - Designed a Java/React/MySQL solution for enterprise permissions management.
 - Contributed to a winning university project competition for a DHL urban micro-logistics platform.
 
-## GitHub activity
-
-<div align="center">
-  <a href="https://github.com/Hk999-git/Planova/commits/main/"><img src="https://img.shields.io/github/last-commit/Hk999-git/Planova?style=for-the-badge&amp;label=Planova%20%7C%20last%20update&amp;labelColor=101e30&amp;color=146b69&amp;logo=github&amp;logoColor=5eead4" alt="Latest Planova commit"/></a>
-  <a href="https://github.com/Hk999-git/Daily-DSA-Practice/commits/main/"><img src="https://img.shields.io/github/last-commit/Hk999-git/Daily-DSA-Practice?style=for-the-badge&amp;label=DSA%20%7C%20last%20update&amp;labelColor=101e30&amp;color=146b69&amp;logo=github&amp;logoColor=5eead4" alt="Latest Daily DSA Practice commit"/></a>
-</div>
-
-<p align="center"><a href="https://github.com/Hk999-git?tab=repositories">All repositories</a> · <a href="https://github.com/Hk999-git?tab=overview">Contribution overview</a></p>
-
 ---
 
 <p align="center"><strong>Build things that matter. Keep learning. Ship better software.</strong></p>
