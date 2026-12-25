@@ -3,6 +3,7 @@
   <br/>
   <a href="https://github.com/Hk999-git?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-101e30?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4" alt="Explore my repositories"/></a>
   <a href="https://github.com/Hk999-git/Planova"><img src="https://img.shields.io/badge/Latest%20project-Planova-101e30?style=for-the-badge&amp;logoColor=5eead4&amp;color=146b69" alt="Latest project: Planova"/></a>
+  <a href="https://www.linkedin.com/in/hk999/"><img src="https://img.shields.io/badge/LinkedIn-101e30?style=for-the-badge&amp;logo=linkedin&amp;logoColor=5eead4" alt="Connect on LinkedIn"/></a>
 </div>
 
 ## About me
