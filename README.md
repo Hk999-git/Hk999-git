@@ -78,8 +78,8 @@ Open to software engineering and applied AI opportunities in Germany.
 ## GitHub activity
 
 <div align="center">
-  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=Hk999-git&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=0d1726&amp;title_color=5eead4&amp;text_color=cbd5e1&amp;icon_color=60a5fa&amp;border_color=30455b" alt="GitHub activity statistics"/>
-  <img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hk999-git&amp;layout=compact&amp;langs_count=6&amp;bg_color=0d1726&amp;title_color=5eead4&amp;text_color=cbd5e1&amp;border_color=30455b" alt="Languages in public GitHub repositories"/>
+  <a href="https://github.com/Hk999-git/Planova/commits/main/"><img src="https://img.shields.io/github/last-commit/Hk999-git/Planova?style=for-the-badge&amp;label=Planova%20%7C%20last%20update&amp;labelColor=101e30&amp;color=146b69&amp;logo=github&amp;logoColor=5eead4" alt="Latest Planova commit"/></a>
+  <a href="https://github.com/Hk999-git/Daily-DSA-Practice/commits/main/"><img src="https://img.shields.io/github/last-commit/Hk999-git/Daily-DSA-Practice?style=for-the-badge&amp;label=DSA%20%7C%20last%20update&amp;labelColor=101e30&amp;color=146b69&amp;logo=github&amp;logoColor=5eead4" alt="Latest Daily DSA Practice commit"/></a>
 </div>
 
 <p align="center"><a href="https://github.com/Hk999-git?tab=repositories">All repositories</a> · <a href="https://github.com/Hk999-git?tab=overview">Contribution overview</a></p>
