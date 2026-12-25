@@ -2,7 +2,7 @@
   <img src="./assets/hero.svg" width="100%" alt="Hari Krishna C — Software Engineer | Full-stack systems and Applied GenAI | Heidelberg, Germany" />
   <br/>
   <a href="https://github.com/Hk999-git?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-101e30?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4" alt="Explore my repositories"/></a>
-  <a href="https://github.com/Hk999-git/Planova"><img src="https://img.shields.io/badge/Featured%20project-Planova-101e30?style=for-the-badge&amp;logoColor=5eead4&amp;color=146b69" alt="Featured project: Planova"/></a>
+  <a href="https://github.com/Hk999-git/Planova"><img src="https://img.shields.io/badge/Latest%20project-Planova-101e30?style=for-the-badge&amp;logoColor=5eead4&amp;color=146b69" alt="Latest project: Planova"/></a>
 </div>
 
 ## About me
@@ -47,26 +47,17 @@ Open to software engineering and applied AI opportunities in Germany.
   </tr>
 </table>
 
-## Featured engineering projects
+## Latest project
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Hk999-git/Planova">Planova</a></h3>
-      <p>AI-powered project management workspace that transforms business requirements into structured backlogs, complete with epics, user stories, tasks and acceptance criteria.</p>
-      <p><code>Java 21</code> <code>Spring Boot</code> <code>React</code> <code>MySQL</code> <code>Gemini</code></p>
-      <p>AI-generated drafts · Kanban board · Role-based workflows · Automated tests</p>
-      <a href="https://github.com/Hk999-git/Planova">View repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Hk999-git/Daily-DSA-Practice">Daily DSA Practice</a></h3>
-      <p>A growing Java 21 practice archive with algorithm exercises, AI-generated reference solutions, tests and complexity analysis.</p>
-      <p><code>Algorithms</code> <code>Data structures</code> <code>Java</code></p>
-      <p>Problem statements · Reference solutions · Tests</p>
-      <a href="https://github.com/Hk999-git/Daily-DSA-Practice">View repository →</a>
-    </td>
-  </tr>
-</table>
+### [Planova](https://github.com/Hk999-git/Planova)
+
+AI-powered project management workspace that transforms business requirements into structured backlogs, complete with epics, user stories, tasks and acceptance criteria.
+
+`Java 21` · `Spring Boot` · `React` · `MySQL` · `Gemini`
+
+AI-generated drafts · Kanban board · Role-based workflows · Automated tests
+
+[View repository →](https://github.com/Hk999-git/Planova)
 
 ## Experience &amp; impact
 
