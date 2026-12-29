@@ -36,8 +36,8 @@ Open to software engineering and applied AI opportunities in Germany.
 | **Spotlight** · Feb 2024 | Proactive RTC contributions and innovative ideas |
 
 <p align="center">
-  <a href="./achievements/certificates/2023-06-round-of-applause.png"><img src="./achievements/certificates/2023-06-round-of-applause.png" width="46%" alt="Bosch SHABASH Round of Applause certificate"></a>
-  <a href="./achievements/certificates/2024-03-the-star.png"><img src="./achievements/certificates/2024-03-the-star.png" width="46%" alt="Bosch SHABASH The Star certificate"></a>
+  <a href="./achievements/certificates/2023-06-round-of-applause.pdf"><img src="./achievements/certificates/2023-06-round-of-applause.png" width="46%" alt="Bosch SHABASH Round of Applause certificate"></a>
+  <a href="./achievements/certificates/2024-03-the-star.pdf"><img src="./achievements/certificates/2024-03-the-star.png" width="46%" alt="Bosch SHABASH The Star certificate"></a>
 </p>
 
 [View all 10 recognitions and certificate previews →](./achievements/README.md)
