@@ -23,6 +23,25 @@ hari:
 
 Open to software engineering and applied AI opportunities in Germany.
 
+## Awards &amp; recognition
+
+**10 SHABASH recognitions at Bosch Global Software Technologies (2023–2026)** for engineering contributions, collaboration, ownership and continuous learning.
+
+| Recognition | Highlight |
+| --- | --- |
+| **You Did It** · Mar 2026 | Project-area template updates supporting Automotive SPICE assessment under tight deadlines |
+| **The Star** · Mar 2024 | Independently handled an IBM RTC template migration |
+| **Ace Performer** · Jun 2024 | RTC support and contribution to an enterprise tooling rollout |
+| **Round of Applause** · Jun 2023 | Method Park scripting and Global Configuration prototyping |
+| **Spotlight** · Feb 2024 | Proactive RTC contributions and innovative ideas |
+
+<p align="center">
+  <a href="./achievements/certificates/2023-06-round-of-applause.png"><img src="./achievements/certificates/2023-06-round-of-applause.png" width="46%" alt="Bosch SHABASH Round of Applause certificate"></a>
+  <a href="./achievements/certificates/2024-03-the-star.png"><img src="./achievements/certificates/2024-03-the-star.png" width="46%" alt="Bosch SHABASH The Star certificate"></a>
+</p>
+
+[View all 10 recognitions and certificate previews →](./achievements/README.md)
+
 ## Engineering toolkit
 
 <table>
