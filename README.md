@@ -8,13 +8,13 @@
 
 ## About me
 
-I'm a software engineer with four years of industry experience at Bosch Global Software Technologies, now pursuing an M.Sc. in Applied Computer Science at SRH University in Heidelberg, Germany.
+I'm a software engineer with four years of industry experience at Bosch Global Software Technologies (August 2022 – September 2026), now pursuing an M.Sc. in Applied Computer Science at SRH University in Heidelberg, Germany.
 
 I enjoy building reliable backend systems, end-to-end applications and developer automation. My current focus is applying large language models to real software engineering problems.
 
 ```yaml
 hari:
-  background:  Former Senior Software Engineer @ Bosch
+  background:  Former Senior Software Engineer @ Bosch (August 2022 – September 2026)
   education:   M.Sc. Applied Computer Science @ SRH University
   location:    Heidelberg, Germany
   focus:       [Backend Engineering, Full-Stack Development, Applied GenAI]
@@ -25,7 +25,7 @@ Open to software engineering and applied AI opportunities in Germany.
 
 ## Awards &amp; recognition
 
-**10 SHABASH recognitions at Bosch Global Software Technologies (2023–2026)** for engineering contributions, collaboration, ownership and continuous learning.
+**10 SHABASH recognitions at Bosch Global Software Technologies (June 2023 – July 2026)** for engineering contributions, collaboration, ownership and continuous learning.
 
 | Recognition | Highlight |
 | --- | --- |
@@ -36,8 +36,8 @@ Open to software engineering and applied AI opportunities in Germany.
 | **Spotlight** · Feb 2024 | Proactive RTC contributions and innovative ideas |
 
 <p align="center">
-  <a href="./achievements/certificates/2023-06-round-of-applause.pdf"><img src="./achievements/certificates/2023-06-round-of-applause.png" width="46%" alt="Bosch SHABASH Round of Applause certificate"></a>
-  <a href="./achievements/certificates/2024-03-the-star.pdf"><img src="./achievements/certificates/2024-03-the-star.png" width="46%" alt="Bosch SHABASH The Star certificate"></a>
+  <a href="./achievements/certificates/2023-06-round-of-applause.pdf"><img src="./achievements/certificates/2023-06-round-of-applause-original.png" width="46%" alt="Bosch SHABASH Round of Applause certificate"></a>
+  <a href="./achievements/certificates/2024-03-the-star.pdf"><img src="./achievements/certificates/2024-03-the-star-original.png" width="46%" alt="Bosch SHABASH The Star certificate"></a>
 </p>
 
 [View all 10 recognitions and certificate previews →](./achievements/README.md)
@@ -81,9 +81,14 @@ AI-generated drafts · Kanban board · Role-based workflows · Automated tests
 
 ## Experience &amp; impact
 
+**Bosch Global Software Technologies** · August 2022 – September 2026
+
 - Built full-stack engineering tools, workflow automation and ALM integrations at Bosch.
 - Worked on REST API integrations, CI/CD reporting, testing and developer productivity.
 - Designed a Java/React/MySQL solution for enterprise permissions management.
+
+**SRH University**
+
 - Contributed to a winning university project competition for a DHL urban micro-logistics platform.
 
 ---
