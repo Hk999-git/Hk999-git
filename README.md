@@ -1,31 +1,73 @@
 <div align="center">
   <img src="./assets/hero.svg" width="100%" alt="Hari Krishna C — Software Engineer | Full-stack systems and Applied GenAI | Heidelberg, Germany" />
-  <br/>
-  <a href="https://github.com/Hk999-git?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-101e30?style=for-the-badge&amp;logo=github&amp;logoColor=5eead4" alt="Explore my repositories"/></a>
-  <a href="https://github.com/Hk999-git/Planova"><img src="https://img.shields.io/badge/Latest%20project-Planova-101e30?style=for-the-badge&amp;logoColor=5eead4&amp;color=146b69" alt="Latest project: Planova"/></a>
-  <a href="https://www.linkedin.com/in/hk999/"><img src="https://img.shields.io/badge/LinkedIn-101e30?style=for-the-badge&amp;logo=linkedin&amp;logoColor=5eead4" alt="Connect on LinkedIn"/></a>
+  <p>
+    <a href="https://github.com/Hk999-git/Planova">Latest project: Planova</a> ·
+    <a href="./achievements/README.md">Awards &amp; recognition</a> ·
+    <a href="https://www.linkedin.com/in/hk999/">LinkedIn</a>
+  </p>
 </div>
 
 ## About me
 
-I'm a software engineer with four years of industry experience at Bosch Global Software Technologies (August 2022 – September 2026), now pursuing an M.Sc. in Applied Computer Science at SRH University in Heidelberg, Germany.
+I'm a **Full-Stack Software Engineer** with 4+ years of professional experience at Bosch Global Software Technologies and a current M.Sc. student in Applied Computer Science at SRH University Heidelberg.
 
-I enjoy building reliable backend systems, end-to-end applications and developer automation. My current focus is applying large language models to real software engineering problems.
+I build backend services, full-stack applications, enterprise integrations and developer automation. My core stack is **Java, Spring Boot, React, MySQL and Python**, with a growing focus on applied generative AI.
 
-```yaml
-hari:
-  background:  Former Senior Software Engineer @ Bosch (August 2022 – September 2026)
-  education:   M.Sc. Applied Computer Science @ SRH University
-  location:    Heidelberg, Germany
-  focus:       [Backend Engineering, Full-Stack Development, Applied GenAI]
-  exploring:   [RAG, LLM evaluation, AI agents, production AI systems]
-```
+Based in Heidelberg, Germany. Open to full-time and working-student opportunities in software engineering and applied AI.
 
-Open to software engineering and applied AI opportunities in Germany.
+## Latest project
 
-## Awards &amp; recognition
+### [Planova — AI-powered project management platform](https://github.com/Hk999-git/Planova)
 
-**10 SHABASH recognitions at Bosch Global Software Technologies (June 2023 – July 2026)** for engineering contributions, collaboration, ownership and continuous learning.
+A full-stack application that turns business requirements into structured, editable backlogs using the Google Gemini API.
+
+- Generates epics, user stories, tasks, acceptance criteria and clarification questions.
+- Supports Kanban workflows, role-based access, assignees, contributors, comments and status history.
+- Includes workload and progress reporting, a Spring Boot REST API and automated backend tests.
+
+**Stack:** Java 21 · Spring Boot · React · Vite · MySQL · Gemini API · JUnit · Mockito
+
+[Explore the repository](https://github.com/Hk999-git/Planova) · [Architecture and tech stack](https://github.com/Hk999-git/Planova#architecture-and-tech-stack) · [Local setup](https://github.com/Hk999-git/Planova#run-locally)
+
+## Professional experience
+
+### Bosch Global Software Technologies
+**Senior Software Engineer** · August 2022 – September 2026 · Bengaluru, India
+
+- Developed an enterprise permissions-management application using Java, Spring Boot, React, MySQL and SSO for **500+ users**, reducing permission-management effort by approximately **30–40%**.
+- Built reusable Java and Python automation and REST API integrations, saving **10+ hours per week**.
+- Optimized IBM EWM/RTC workflows through automated validations and business rules, reducing manual effort by approximately **35%**.
+- Integrated IBM EWM/RTC with GitHub to improve change traceability; built Jenkins CI/CD pipelines and Docs-as-Code workflows for automated reporting and documentation validation.
+- Used Docker, Maven, JUnit and Selenium for reproducible development workflows and automated testing.
+
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Java (8, 11, 21), Python, JavaScript, SQL |
+| Backend | Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs |
+| Frontend | React, HTML, CSS, JavaScript |
+| Databases | MySQL, relational database design |
+| DevOps | Docker, Jenkins, CI/CD, Maven, Git, GitHub, GitLab |
+| Testing | JUnit, Mockito, Selenium, API testing |
+| Enterprise integration | IBM EWM/RTC, DNG, ETM, Global Configuration, Method Park Stages, Jazz REST APIs |
+| Applied AI | Gemini API, OpenAI API, prompt engineering, structured LLM outputs |
+
+Currently exploring: retrieval-augmented generation (RAG), LLM evaluation, AI agents and production AI systems.
+
+## Education
+
+**M.Sc. Applied Computer Science** · SRH University Heidelberg, Germany  
+October 2026 – Present · Expected graduation September 2028
+
+- University project competition winner: DHL Urban Micro-Logistics Coordination Platform.
+
+**B.E. Computer Science and Engineering** · AMC Engineering College, VTU, India  
+August 2018 – May 2022
+
+## Awards & recognition
+
+Received **10 Bosch SHABASH recognitions** from June 2023 to July 2026 for engineering delivery, collaboration, ownership and continuous learning.
 
 | Recognition | Highlight |
 | --- | --- |
@@ -40,57 +82,4 @@ Open to software engineering and applied AI opportunities in Germany.
   <a href="./achievements/certificates/2024-03-the-star.pdf"><img src="./achievements/certificates/2024-03-the-star-original.png" width="46%" alt="Bosch SHABASH The Star certificate"></a>
 </p>
 
-[View all 10 recognitions and certificate previews →](./achievements/README.md)
-
-## Engineering toolkit
-
-<table>
-  <tr>
-    <td><strong>Languages</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=java,python,js&amp;theme=dark" alt="Java, Python, JavaScript"/></td>
-    <td>Java · Python · JavaScript</td>
-  </tr>
-  <tr>
-    <td><strong>Full-stack</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=spring,react,mysql&amp;theme=dark" alt="Spring Boot, React, MySQL"/></td>
-    <td>Spring Boot · React · MySQL · REST APIs</td>
-  </tr>
-  <tr>
-    <td><strong>DevOps &amp; testing</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,jenkins,maven,git,github&amp;theme=dark" alt="Docker, Jenkins, Maven, Git and GitHub"/></td>
-    <td>CI/CD · Docker · Maven · Git · JUnit · Mockito</td>
-  </tr>
-  <tr>
-    <td><strong>Applied AI</strong></td>
-    <td><img src="https://img.shields.io/badge/LLM%20APIs-0d1726?style=flat-square&amp;logo=googlegemini&amp;logoColor=5eead4" alt="LLM APIs"/></td>
-    <td>Gemini · OpenAI APIs · Structured AI outputs</td>
-  </tr>
-</table>
-
-## Latest project
-
-### [Planova](https://github.com/Hk999-git/Planova)
-
-AI-powered project management workspace that transforms business requirements into structured backlogs, complete with epics, user stories, tasks and acceptance criteria.
-
-`Java 21` · `Spring Boot` · `React` · `MySQL` · `Gemini`
-
-AI-generated drafts · Kanban board · Role-based workflows · Automated tests
-
-[View repository →](https://github.com/Hk999-git/Planova)
-
-## Experience &amp; impact
-
-**Bosch Global Software Technologies** · August 2022 – September 2026
-
-- Built full-stack engineering tools, workflow automation and ALM integrations at Bosch.
-- Worked on REST API integrations, CI/CD reporting, testing and developer productivity.
-- Designed a Java/React/MySQL solution for enterprise permissions management.
-
-**SRH University**
-
-- Contributed to a winning university project competition for a DHL urban micro-logistics platform.
-
----
-
-<p align="center"><strong>Build things that matter. Keep learning. Ship better software.</strong></p>
+**[View all 10 recognitions and original certificates](./achievements/README.md)**
