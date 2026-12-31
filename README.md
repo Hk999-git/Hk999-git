@@ -85,5 +85,5 @@ Received **10 Bosch SHABASH recognitions** from June 2023 to July 2026 for engin
 **[View all 10 recognitions and original certificates](./achievements/README.md)**
 
 <p align="center">
-  <img src="./assets/dev-dog.gif" width="600" alt="Animated pixel-art dog sleeping, running, playing with a ball, and chewing a toy" />
+  <img src="./assets/dev-dog.gif" width="600" alt="Animated yellow Labrador retriever looking at you, fetching a thrown ball, chewing a toy, and sleeping" />
 </p>
