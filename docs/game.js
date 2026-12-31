@@ -66,7 +66,7 @@ async function start(){
  scene.addEventListener('pointerup',e=>{const r=canvas.getBoundingClientRect();const x=(e.clientX-r.left)/r.width*W,y=(e.clientY-r.top)/r.height*H;if(game.hitDog(x,y))game.pet();else game.throwAt(x);});
  scene.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();game.throwRandom();}});
  let prev=performance.now(),lastMessage='',lastCount=-1,lastSleeping=null;
- function frame(now){const dt=Math.min(.05,Math.max(0,(now-prev)/1000));prev=now;game.update(dt);draw(ctx,game,park,atlas);if(game.message!==lastMessage){lastMessage=game.message;status.textContent=lastMessage;}if(lastCount!==game.fetches){lastCount=game.fetches;score.textContent=lastCount;}const sleeping=game.state==='sleep';if(sleeping!==lastSleeping){lastSleeping=sleeping;sleepLabel.textContent=sleeping?'Wake up':'Nap';}requestAnimationFrame(frame);}
+ function frame(now){let elapsed=Math.min(1,Math.max(0,(now-prev)/1000));prev=now;while(elapsed>0){const dt=Math.min(.05,elapsed);game.update(dt);elapsed-=dt;}draw(ctx,game,park,atlas);if(game.message!==lastMessage){lastMessage=game.message;status.textContent=lastMessage;}if(lastCount!==game.fetches){lastCount=game.fetches;score.textContent=lastCount;}const sleeping=game.state==='sleep';if(sleeping!==lastSleeping){lastSleeping=sleeping;sleepLabel.textContent=sleeping?'Wake up':'Nap';}requestAnimationFrame(frame);}
  requestAnimationFrame(frame);
 }
 if(typeof document!=='undefined')start();
