@@ -85,5 +85,7 @@ Received **10 Bosch SHABASH recognitions** from June 2023 to July 2026 for engin
 **[View all 10 recognitions and original certificates](./achievements/README.md)**
 
 <p align="center">
-  <img src="./assets/dev-dog.gif" width="600" alt="Animated pixel-art yellow Labrador playing fetch, chewing a toy, and napping in a sunny dog park" />
+  <a href="https://hk999-git.github.io/Hk999-git/"><img src="./assets/dev-dog.gif" width="600" alt="Animated pixel-art yellow Labrador playing fetch, chewing a toy, and napping in a sunny dog park" /></a>
+  <br />
+  <a href="https://hk999-git.github.io/Hk999-git/">Play with my Labrador</a>
 </p>
